@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model & Styling Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="container header-container">
+        <h1>Understanding the CSS Box Model 📦</h1>
+        <nav>
+            <ul>
+                <li><a href="#intro">Introduction</a></li>
+                <li><a href="#cards">Cards</a></li>
+                <li><a href="#button-section">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="intro" class="container main-section">
+            <h2>Section 1: Headings & Paragraphs</h2>
+            <p class="intro-paragraph">
+                This paragraph demonstrates **padding** and a **border**. Padding is the space between the content and the border. The border helps to define the element's edge.
+            </p>
+            <p>
+                This standard paragraph has default spacing. The **margin** applied to the paragraphs in the CSS will create space *outside* the border, separating them from other elements.
+            </p>
+        </section>
+
+        <section id="cards" class="container card-section">
+            <h2>Section 2: Card Layout</h2>
+            <div class="card">
+                <h3>Card One</h3>
+                <p>A card demonstrating controlled spacing. It uses a defined width and margin for side-by-side layout.</p>
+            </div>
+            <div class="card">
+                <h3>Card Two</h3>
+                <p>Each card's background color helps to visualize its boundary and how margin/padding affects its internal and external spacing.</p>
+            </div>
+            <div class="card">
+                <h3>Card Three</h3>
+                <p>These elements are styled with a common class to ensure a consistent look and feel across the layout.</p>
+            </div>
+        </section>
+        
+        <section id="button-section" class="container button-section">
+            <h2>Section 3: Button Styling</h2>
+            <button class="styled-button">Click Me!</button>
+        </section>
+    </main>
+
+    <footer class="container footer-container">
+        <p>&copy; 2025 Box Model Demo</p>
+    </footer>
+
+</body>
+</html>
